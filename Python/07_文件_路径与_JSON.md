@@ -127,7 +127,7 @@ restored = json.loads(text)
 assert restored == data
 ```
 
-`ensure_ascii=False` 能直接保存中文，`indent=2` 便于人工查看。
+`ensure_ascii=False` 是让 非 ASCII 字符（如中文）直接显示，`indent=2` 便于人工查看。
 
 ### 3.2 文件读写
 
